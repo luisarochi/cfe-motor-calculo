@@ -1,0 +1,118 @@
+{
+    "regions": {
+      "Peninsular": {
+        "states": ["Quintana Roo", "Yucatán", "Campeche"],
+        "municipalities": {
+          "Quintana Roo": ["Benito Juárez", "Solidaridad", "Cozumel", "Isla Mujeres", "Tulum", "Othón P. Blanco", "Felipe Carrillo Puerto"],
+          "Yucatán": ["Mérida", "Progreso", "Valladolid"],
+          "Campeche": ["Campeche", "Ciudad del Carmen"]
+        }
+      }
+    },
+    "tariffs": {
+      "GDMTH": {
+        "Peninsular": {
+          "2024": {
+            "01": {
+              "energy": {
+                "base": 1.27,
+                "intermedia": 2.11,
+                "punta": 2.47
+              },
+              "demand": {
+                "distribution": 64.00,
+                "capacity": 432.00
+              },
+              "fixed_charge": 467.00,
+              "factor_carga": 0.60
+            },
+            "02": {
+              "energy": {
+                "base": 1.28,
+                "intermedia": 2.12,
+                "punta": 2.48
+              },
+              "demand": {
+                "distribution": 64.00,
+                "capacity": 432.00
+              },
+              "fixed_charge": 467.00,
+              "factor_carga": 0.60
+            },
+            "03": {
+              "energy": {
+                "base": 1.29,
+                "intermedia": 2.13,
+                "punta": 2.49
+              },
+              "demand": {
+                "distribution": 64.00,
+                "capacity": 432.00
+              },
+              "fixed_charge": 467.00,
+              "factor_carga": 0.60
+            }
+          }
+        }
+      }
+    },
+    "periods": {
+      "Peninsular": {
+        "winter": {
+          "name": "Último domingo de octubre - Sábado anterior al primer domingo de abril",
+          "start_rule": "last_sunday_october",
+          "end_rule": "saturday_before_first_sunday_april",
+          "schedule": {
+            "weekday": {
+              "base": ["00:00-06:00"],
+              "intermedia": ["06:00-18:00", "22:00-23:59"],
+              "punta": ["18:00-22:00"]
+            },
+            "saturday": {
+              "base": ["00:00-08:00"],
+              "intermedia": ["08:00-19:00", "21:00-23:59"],
+              "punta": ["19:00-21:00"]
+            },
+            "sunday": {
+              "base": ["00:00-18:00"],
+              "intermedia": ["18:00-23:59"],
+              "punta": []
+            }
+          }
+        },
+        "summer": {
+          "name": "Primer domingo de abril - Sábado anterior al último domingo de octubre",
+          "start_rule": "first_sunday_april",
+          "end_rule": "saturday_before_last_sunday_october",
+          "schedule": {
+            "weekday": {
+              "base": ["00:00-06:00"],
+              "intermedia": ["06:00-20:00", "22:00-23:59"],
+              "punta": ["20:00-22:00"]
+            },
+            "saturday": {
+              "base": ["00:00-07:00"],
+              "intermedia": ["07:00-23:59"],
+              "punta": []
+            },
+            "sunday": {
+              "base": ["00:00-19:00"],
+              "intermedia": ["19:00-23:59"],
+              "punta": []
+            }
+          }
+        }
+      }
+    },
+    "holidays": {
+      "2024": [
+        "2024-01-01",
+        "2024-02-05",
+        "2024-03-18",
+        "2024-05-01",
+        "2024-09-16",
+        "2024-11-18",
+        "2024-12-25"
+      ]
+    }
+  }
